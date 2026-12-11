@@ -7,13 +7,13 @@
 Summary:	Config::Auto - magical config file parser
 Summary(pl.UTF-8):	Config::Auto - magiczny parser plików konfiguracyjnych
 Name:		perl-Config-Auto
-Version:	0.42
-Release:	2
+Version:	0.44
+Release:	1
 # same as perl
 License:	GPL v1+ or Artistic
 Group:		Development/Languages/Perl
 Source0:	http://www.cpan.org/modules/by-module/Config/%{pdir}-%{pnam}-%{version}.tar.gz
-# Source0-md5:	baa0907e5c79c0bf8c91cfe8b56577de
+# Source0-md5:	11bdd333bfb4dcf414fb78ab40a73f7f
 URL:		http://search.cpan.org/dist/Config-Auto/
 %if %{with tests}
 BuildRequires:	perl-Config-IniFiles
